@@ -4,7 +4,7 @@
 
 **Reproduce first, fix with evidence.** Turn complex problems into small, verifiable steps.
 
-📍 China · Java ·  Go ·  Python · TypeScript · JavaScript
+📍 China · Java · Python · Go · TypeScript · JavaScript
 
 **[Personal site →](https://ade-hale.github.io)** · [Open source ↓](#open-source)
 
@@ -12,9 +12,9 @@
 
 ### 🧭 What I'm Working On
 
-I focus on the AI assistant ecosystem, messaging platform integrations, and agent tooling — mainly in TypeScript / JavaScript, while learning Go.
+I focus on the AI assistant ecosystem, messaging platform integrations, and agent tooling — mainly in Java / Python / Go, and in TypeScript / JavaScript for projects such as OpenClaw.
 
-My public contributions centre on OpenClaw: finding the root cause, making small and complete fixes, adding regression tests, and verifying against real environments rather than only making unit tests pass.
+My public contributions include OpenClaw and Spring AI: finding the root cause, making small and complete fixes, adding regression tests, and verifying against real environments rather than only making unit tests pass.
 
 I like to start from a concrete problem: reproduce it, break it down, ship a small verifiable version, then keep improving it.
 
@@ -32,9 +32,20 @@ Every entry carries its source (bundled / user / project / custom), so you can t
 
 Public work I have submitted — each link goes to the actual change:
 
+**Merged**
+
 | Project | My contribution |
 | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Fixed attachment filenames being dropped in the Feishu channel: explicit and positional filenames now survive the send, reply, and fallback paths, with regression tests and live verification read back from the Feishu API — [PR #205415](https://github.com/openclaw/openclaw/pull/205415) (fixes [issue #205246](https://github.com/openclaw/openclaw/issues/205246), in re-review) |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Skip complete empty histories in Learn from conversations instead of synthesizing a checkpoint or failing the whole run — [PR #217731](https://github.com/openclaw/openclaw/pull/217731) (fixes [issue #217582](https://github.com/openclaw/openclaw/issues/217582), merged 2026-12-11) |
+| [Spring AI](https://github.com/spring-projects/spring-ai) | Fix SessionMemoryAdvisor failing to find the session ID on zero-chunk stream completion — [PR #7513](https://github.com/spring-projects/spring-ai/pull/7513) (merged 2026-12-02) |
+
+**In review**
+
+| Project | My contribution |
+| --- | --- |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Attachment filenames in the Feishu channel — [PR #205415](https://github.com/openclaw/openclaw/pull/205415); explicit errors when browser open with a label fails — [PR #206542](https://github.com/openclaw/openclaw/pull/206542) |
+| [Liquibase](https://github.com/liquibase/liquibase) | Stop swallowing releaseLock failures — [PR #8101](https://github.com/liquibase/liquibase/pull/8101) |
+| [HikariCP](https://github.com/brettwooldridge/HikariCP) | Prevent concurrent double-close from returning the same physical connection to the pool twice — [PR #2445](https://github.com/brettwooldridge/HikariCP/pull/2445) |
 
 [All PRs →](https://github.com/pulls?q=is%3Apr+author%3AAde-hale) · [Issue reports →](https://github.com/issues?q=is%3Aissue+author%3AAde-hale)
 
@@ -42,10 +53,11 @@ Public work I have submitted — each link goes to the actual change:
 
 | Area | Practice in public projects & contributions |
 | --- | --- |
-| **TypeScript / JavaScript** | OpenClaw Feishu channel fix, dsh-skill-conflicts |
+| **Java** | Spring AI, Liquibase, and HikariCP fixes |
+| **Python / Go** | Automation and agent tooling |
+| **TypeScript / JavaScript** | OpenClaw fixes, dsh-skill-conflicts |
 | **Messaging integrations** | Feishu / Lark file sending, reply delivery, and attachment metadata |
 | **AI agent tooling** | Skill conflict detection, agent workflow tools |
-| **Go** | Learning; interested in code review and CLI tooling |
 
 > Understand the problem clearly first, then write a small version you can verify; improve a little with every iteration.
 

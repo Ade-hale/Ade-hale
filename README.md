@@ -4,7 +4,7 @@
 
 **先复现，再修复，用证据说话。** 把复杂问题，拆成可以验证的小步。
 
-📍 China · Java ·  Go ·  Python · TypeScript · JavaScript 
+📍 China · Java · Python · Go · TypeScript · JavaScript
 
 **[个人网站 →](https://ade-hale.github.io)** · [开源贡献 ↓](#开源协作)
 
@@ -12,9 +12,9 @@
 
 ### 🧭 我在做什么
 
-我关注 AI 助手生态、消息平台集成与 Agent 工具链，主要用 TypeScript / JavaScript，也在学习 Go。
+我关注 AI 助手生态、消息平台集成与 Agent 工具链，主要用 Java / Python / Go，也用 TypeScript / JavaScript 参与 OpenClaw 等项目。
 
-公开贡献以 OpenClaw 为主：定位根因、做范围小而完整的修复、补回归测试，并尽量用真实环境验证，而不只是让单元测试变绿。
+公开贡献包括 OpenClaw、Spring AI 等项目：定位根因、做范围小而完整的修复、补回归测试，并尽量用真实环境验证，而不只是让单元测试变绿。
 
 我喜欢从具体问题出发：复现、拆解、做出一个能验证的小版本，再继续改进。
 
@@ -32,9 +32,20 @@
 
 以下是我提交的公开工作，链接可直接查看具体改动：
 
+**已合并**
+
 | 项目 | 我参与的改进 |
 | --- | --- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 修复飞书渠道发送附件时文件名丢失的问题：显式文件名与位置文件名在 send、回复与 fallback 路径中不再丢失，并补充回归测试、附飞书 API 服务端读回的真实验证 [PR #205415](https://github.com/openclaw/openclaw/pull/205415)（修复 [issue #205246](https://github.com/openclaw/openclaw/issues/205246)，重审中） |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Learn from conversations 遇到完整空历史时跳过该源，不再合成 checkpoint 或导致整轮 run 失败 [PR #217731](https://github.com/openclaw/openclaw/pull/217731)（修复 [issue #217582](https://github.com/openclaw/openclaw/issues/217582)，2026-12-11 合并） |
+| [Spring AI](https://github.com/spring-projects/spring-ai) | 修复零 chunk 流完成时 SessionMemoryAdvisor 找不到 session ID 的问题 [PR #7513](https://github.com/spring-projects/spring-ai/pull/7513)（2026-12-02 合并） |
+
+**评审中**
+
+| 项目 | 我参与的改进 |
+| --- | --- |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 修复飞书渠道发送附件时文件名丢失的问题 [PR #205415](https://github.com/openclaw/openclaw/pull/205415)；浏览器 open 带 label 失败时显式报错 [PR #206542](https://github.com/openclaw/openclaw/pull/206542) |
+| [Liquibase](https://github.com/liquibase/liquibase) | releaseLock 失败不再被吞掉 [PR #8101](https://github.com/liquibase/liquibase/pull/8101) |
+| [HikariCP](https://github.com/brettwooldridge/HikariCP) | 并发 double-close 不再把同一物理连接归还连接池两次 [PR #2445](https://github.com/brettwooldridge/HikariCP/pull/2445) |
 
 [全部 PR →](https://github.com/pulls?q=is%3Apr+author%3AAde-hale) · [问题报告 →](https://github.com/issues?q=is%3Aissue+author%3AAde-hale)
 
@@ -42,10 +53,11 @@
 
 | 方向 | 公开项目与贡献中的实践 |
 | --- | --- |
-| **TypeScript / JavaScript** | OpenClaw 飞书渠道修复、dsh-skill-conflicts |
+| **Java** | Spring AI、Liquibase、HikariCP 修复 |
+| **Python / Go** | 自动化与 Agent 工具 |
+| **TypeScript / JavaScript** | OpenClaw 修复、dsh-skill-conflicts |
 | **消息平台集成** | 飞书 / Lark 文件发送、回复投递与附件元数据处理 |
 | **AI Agent 工具** | Skill 冲突检测、Agent 工作流工具 |
-| **Go** | 学习中，关注代码评审与 CLI 工具 |
 
 > 先把问题看清楚，再写一个可以验证的小版本；每次都比上次前进一点点。
 
