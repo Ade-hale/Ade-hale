@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Ade-hale <img align="absmiddle" src="./assets/icons/sparkles.svg" width="26" height="26" alt="">
+# Hi, I'm Jingbo Xu <img align="absmiddle" src="./assets/icons/sparkles.svg" width="26" height="26" alt="">
 
 **简体中文** · [English](./README.en.md)
 
