@@ -32,6 +32,18 @@ Every entry carries its source (bundled / user / project / custom), so you can t
 
 [How to use it →](https://github.com/Ade-hale/dsh-skill-conflicts#用法)
 
+#### [Pawlish](https://github.com/Ade-hale/pawlish)
+
+**Check the gate rules before you submit.** Deterministic PR preflight against the target repository's own rules (19 built-in presets), proof bound to the current HEAD and marked stale when it moves, unverified items stated plainly. v0.1.0 released; listed on GitHub Marketplace as [Pawlish PR Check](https://github.com/marketplace/actions/pawlish-pr-check).
+
+#### [triggercheck](https://github.com/Ade-hale/triggercheck)
+
+**Two skills. One trigger. Who answers?** Detects skills whose trigger descriptions compete for the same request: hard conflicts you can trust, suspected ones as a candidate list.
+
+#### [Tongwen](https://github.com/Ade-hale/tongwen)
+
+**One script for every agent.** Cross-agent config doctor and sync: read-only checks first, dry-run by default, conflicts never overwritten, secrets never synced automatically.
+
 ### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="20" height="20" alt=""> Open Source
 
 Public work I have submitted — each link goes to the actual change:
@@ -50,6 +62,8 @@ Public work I have submitted — each link goes to the actual change:
 | [OpenClaw](https://github.com/openclaw/openclaw) | Attachment filenames in the Feishu channel — [PR #205415](https://github.com/openclaw/openclaw/pull/205415); explicit errors when browser open with a label fails — [PR #206542](https://github.com/openclaw/openclaw/pull/206542) |
 | [Liquibase](https://github.com/liquibase/liquibase) | Stop swallowing releaseLock failures — [PR #8101](https://github.com/liquibase/liquibase/pull/8101) |
 | [HikariCP](https://github.com/brettwooldridge/HikariCP) | Prevent concurrent double-close from returning the same physical connection to the pool twice — [PR #2445](https://github.com/brettwooldridge/HikariCP/pull/2445) |
+| [gRPC Java](https://github.com/grpc/grpc-java) | RLS cache refresh failures no longer discard still-valid cached data early — [PR #13232](https://github.com/grpc/grpc-java/pull/13232) |
+| [Druid](https://github.com/alibaba/druid) | Support parenthesized alter table add column syntax for Dameng and other dialects — [PR #6756](https://github.com/alibaba/druid/pull/6756) |
 
 [All PRs →](https://github.com/pulls?q=is%3Apr+author%3AAde-hale) · [Issue reports →](https://github.com/issues?q=is%3Aissue+author%3AAde-hale)
 
@@ -61,7 +75,7 @@ Public work I have submitted — each link goes to the actual change:
 | **Python / Go** | Automation and agent tooling |
 | **TypeScript / JavaScript** | OpenClaw fixes, dsh-skill-conflicts |
 | **Messaging integrations** | Feishu / Lark file sending, reply delivery, and attachment metadata |
-| **AI agent tooling** | Skill conflict detection, agent workflow tools |
+| **AI agent tooling** | Pawlish, triggercheck, Tongwen, skill conflict detection |
 
 > Understand the problem clearly first, then write a small version you can verify; improve a little with every iteration.
 

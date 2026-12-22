@@ -32,6 +32,18 @@
 
 [查看用法 →](https://github.com/Ade-hale/dsh-skill-conflicts#用法)
 
+#### [Pawlish · 一把过](https://github.com/Ade-hale/pawlish)
+
+**提交 PR 前，先把关口验一遍。** 按目标仓库的规矩做确定性预检（19 个内置 preset），证明绑定当前 HEAD，过期自动标 stale，未验证项如实写明。v0.1.0 已发布，GitHub Marketplace 以 [Pawlish PR Check](https://github.com/marketplace/actions/pawlish-pr-check) 上架。
+
+#### [triggercheck](https://github.com/Ade-hale/triggercheck)
+
+**技能越装越多，别让它们抢同一句话。** 检查多个 skill 的触发描述是否互相抢占：硬冲突可信，疑似项给候选清单。
+
+#### [Tongwen · 同文](https://github.com/Ade-hale/tongwen)
+
+**One script for every agent.** 跨 Agent 配置体检与同步：先只读 doctor，同步默认 dry-run，冲突永不覆盖，密钥永不自动同步。
+
 ### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="20" height="20" alt=""> 开源协作
 
 以下是我提交的公开工作，链接可直接查看具体改动：
@@ -50,6 +62,8 @@
 | [OpenClaw](https://github.com/openclaw/openclaw) | 修复飞书渠道发送附件时文件名丢失的问题 [PR #205415](https://github.com/openclaw/openclaw/pull/205415)；浏览器 open 带 label 失败时显式报错 [PR #206542](https://github.com/openclaw/openclaw/pull/206542) |
 | [Liquibase](https://github.com/liquibase/liquibase) | releaseLock 失败不再被吞掉 [PR #8101](https://github.com/liquibase/liquibase/pull/8101) |
 | [HikariCP](https://github.com/brettwooldridge/HikariCP) | 并发 double-close 不再把同一物理连接归还连接池两次 [PR #2445](https://github.com/brettwooldridge/HikariCP/pull/2445) |
+| [gRPC Java](https://github.com/grpc/grpc-java) | RLS 缓存刷新失败不再提前丢弃仍有效的缓存 [PR #13232](https://github.com/grpc/grpc-java/pull/13232) |
+| [Druid](https://github.com/alibaba/druid) | 达梦等方言支持 alter table add (列) 括号写法 [PR #6756](https://github.com/alibaba/druid/pull/6756) |
 
 [全部 PR →](https://github.com/pulls?q=is%3Apr+author%3AAde-hale) · [问题报告 →](https://github.com/issues?q=is%3Aissue+author%3AAde-hale)
 
@@ -61,7 +75,7 @@
 | **Python / Go** | 自动化与 Agent 工具 |
 | **TypeScript / JavaScript** | OpenClaw 修复、dsh-skill-conflicts |
 | **消息平台集成** | 飞书 / Lark 文件发送、回复投递与附件元数据处理 |
-| **AI Agent 工具** | Skill 冲突检测、Agent 工作流工具 |
+| **AI Agent 工具** | Pawlish、triggercheck、Tongwen、Skill 冲突检测 |
 
 > 先把问题看清楚，再写一个可以验证的小版本；每次都比上次前进一点点。
 
