@@ -36,6 +36,10 @@ Every entry carries its source (bundled / user / project / custom), so you can t
 
 **Check the gate rules before you submit.** Deterministic PR preflight against the target repository's own rules (19 built-in presets), proof bound to the current HEAD and marked stale when it moves, unverified items stated plainly. v0.1.0 released; listed on GitHub Marketplace as [Pawlish PR Check](https://github.com/marketplace/actions/pawlish-pr-check).
 
+#### [Cinnagraph](https://github.com/Ade-hale/cinnagraph)
+
+**A Spring project, drawn as a graph you can trace.** Follow an endpoint down to its implementation, tables, and topics; check the blast radius before you change anything; keep architecture rules as a runnable check. Aspects and string-based reflection are linked statically, with an optional runtime agent when you want ground truth — runtime wins on conflict. v1.0.0 released.
+
 #### [triggercheck](https://github.com/Ade-hale/triggercheck)
 
 **Two skills. One trigger. Who answers?** Detects skills whose trigger descriptions compete for the same request: hard conflicts you can trust, suspected ones as a candidate list.
@@ -59,7 +63,7 @@ Public work I have submitted — each link goes to the actual change:
 
 | Project | My contribution |
 | :--- | :--- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | Attachment filenames in the Feishu channel — [PR #205415](https://github.com/openclaw/openclaw/pull/205415); explicit errors when browser open with a label fails — [PR #206542](https://github.com/openclaw/openclaw/pull/206542) |
+| [OpenClaw](https://github.com/openclaw/openclaw) | Attachment filenames in the Feishu channel — [PR #205415](https://github.com/openclaw/openclaw/pull/205415); explicit errors when browser open with a label fails — [PR #206542](https://github.com/openclaw/openclaw/pull/206542); explicit $skill references expand in isolated cron jobs — [PR #229990](https://github.com/openclaw/openclaw/pull/229990) |
 | [Liquibase](https://github.com/liquibase/liquibase) | Stop swallowing releaseLock failures — [PR #8101](https://github.com/liquibase/liquibase/pull/8101) |
 | [HikariCP](https://github.com/brettwooldridge/HikariCP) | Prevent concurrent double-close from returning the same physical connection to the pool twice — [PR #2445](https://github.com/brettwooldridge/HikariCP/pull/2445) |
 | [gRPC Java](https://github.com/grpc/grpc-java) | RLS cache refresh failures no longer discard still-valid cached data early — [PR #13232](https://github.com/grpc/grpc-java/pull/13232) |

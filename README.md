@@ -36,6 +36,10 @@
 
 **提交 PR 前，先把关口验一遍。** 按目标仓库的规矩做确定性预检（19 个内置 preset），证明绑定当前 HEAD，过期自动标 stale，未验证项如实写明。v0.1.0 已发布，GitHub Marketplace 以 [Pawlish PR Check](https://github.com/marketplace/actions/pawlish-pr-check) 上架。
 
+#### [Cinnagraph · 朱砂](https://github.com/Ade-hale/cinnagraph)
+
+**把 Spring 项目画成一张能追的图。** 接口一路追到实现、表和 Topic，改动前先看影响面，架构规矩写成 check 守着。切面和字符串反射静态连边；想更准可以打开可选的运行时 Agent，冲突时以运行时为准。v1.0.0 已发布。
+
 #### [triggercheck](https://github.com/Ade-hale/triggercheck)
 
 **技能越装越多，别让它们抢同一句话。** 检查多个 skill 的触发描述是否互相抢占：硬冲突可信，疑似项给候选清单。
@@ -59,7 +63,7 @@
 
 | 项目 | 我参与的改进 |
 | :--- | :--- |
-| [OpenClaw](https://github.com/openclaw/openclaw) | 修复飞书渠道发送附件时文件名丢失的问题 [PR #205415](https://github.com/openclaw/openclaw/pull/205415)；浏览器 open 带 label 失败时显式报错 [PR #206542](https://github.com/openclaw/openclaw/pull/206542) |
+| [OpenClaw](https://github.com/openclaw/openclaw) | 修复飞书渠道发送附件时文件名丢失的问题 [PR #205415](https://github.com/openclaw/openclaw/pull/205415)；浏览器 open 带 label 失败时显式报错 [PR #206542](https://github.com/openclaw/openclaw/pull/206542)；隔离定时任务里显式引用的 $skill 正常展开 [PR #229990](https://github.com/openclaw/openclaw/pull/229990) |
 | [Liquibase](https://github.com/liquibase/liquibase) | releaseLock 失败不再被吞掉 [PR #8101](https://github.com/liquibase/liquibase/pull/8101) |
 | [HikariCP](https://github.com/brettwooldridge/HikariCP) | 并发 double-close 不再把同一物理连接归还连接池两次 [PR #2445](https://github.com/brettwooldridge/HikariCP/pull/2445) |
 | [gRPC Java](https://github.com/grpc/grpc-java) | RLS 缓存刷新失败不再提前丢弃仍有效的缓存 [PR #13232](https://github.com/grpc/grpc-java/pull/13232) |
