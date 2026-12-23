@@ -48,7 +48,7 @@ Every entry carries its source (bundled / user / project / custom), so you can t
 
 **One script for every agent.** Cross-agent config doctor and sync: read-only checks first, dry-run by default, conflicts never overwritten, secrets never synced automatically.
 
-### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="20" height="20" alt=""> Open Source
+### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="20" height="20" alt=""> <a name="open-source"></a>Open Source
 
 Public work I have submitted — each link goes to the actual change:
 

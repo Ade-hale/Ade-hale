@@ -8,7 +8,7 @@
 
 <img align="absmiddle" src="./assets/icons/map-pin.svg" width="20" height="20" alt=""> China · <img align="absmiddle" src="./assets/tech/java-badge.svg" width="22" height="22" alt=""> Java · <img align="absmiddle" src="./assets/tech/python-badge.svg" width="22" height="22" alt=""> Python · <img align="absmiddle" src="./assets/tech/go-badge.svg" width="22" height="22" alt=""> Go · <img align="absmiddle" src="./assets/tech/typescript-badge.svg" width="22" height="22" alt=""> TypeScript · <img align="absmiddle" src="./assets/tech/javascript-badge.svg" width="22" height="22" alt=""> JavaScript
 
-<img align="absmiddle" src="./assets/icons/globe.svg" width="20" height="20" alt=""> **[个人网站 →](https://ade-hale.github.io)** · [开源贡献 ↓](#开源协作)
+<img align="absmiddle" src="./assets/icons/globe.svg" width="20" height="20" alt=""> **[个人网站 →](https://ade-hale.github.io)** · [开源贡献 ↓](#open-source)
 
 </div>
 
@@ -48,7 +48,7 @@
 
 **One script for every agent.** 跨 Agent 配置体检与同步：先只读 doctor，同步默认 dry-run，冲突永不覆盖，密钥永不自动同步。
 
-### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="20" height="20" alt=""> 开源协作
+### <img align="absmiddle" src="./assets/icons/git-pull-request.svg" width="20" height="20" alt=""> <a name="open-source"></a>开源协作
 
 以下是我提交的公开工作，链接可直接查看具体改动：
 
